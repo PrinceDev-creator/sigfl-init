@@ -1,0 +1,3 @@
+spring:
+  application:
+    name: preparation_budget
